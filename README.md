@@ -2,7 +2,7 @@
 
 Keyway is a Mac app for clicking with the keyboard. Press `f` and every button, link and row in the front window gets a short label. Type the label and Keyway clicks it.
 
-This repo holds the docs and the issue tracker. Keyway itself is paid and closed source, so there is no app code here. Get it at [keyway.rajgupta.site](https://keyway.rajgupta.site/).
+This repo holds the docs and the issue tracker. Keyway itself is paid and closed source, so there is no app code here. Get it at [usekeyway.com](https://usekeyway.com/).
 
 ## What it does
 
@@ -28,7 +28,7 @@ Needs macOS 14 or later and Accessibility access.
 | `?` | List every key that works in the current app |
 | `cmd-shift-space` | Show labels, also while you type in a text field |
 
-The full list is in the [shortcuts guide](https://keyway.rajgupta.site/guides/keyway-keyboard-shortcuts).
+The full list is in the [shortcuts guide](https://usekeyway.com/guides/keyway-keyboard-shortcuts).
 
 ## MCP server for AI agents
 
@@ -40,7 +40,7 @@ Add it to Claude Code:
 claude mcp add keyway -- /Applications/Keyway.app/Contents/MacOS/Keyway --mcp
 ```
 
-The agent lists the controls in the front window, each with a label, a role and a name, then clicks, types or scrolls by label. The current tool list is in the [MCP guide](https://keyway.rajgupta.site/guides/mcp-server-ai-agent-mac-apps).
+The agent lists the controls in the front window, each with a label, a role and a name, then clicks, types or scrolls by label. The current tool list is in the [MCP guide](https://usekeyway.com/guides/mcp-server-ai-agent-mac-apps).
 
 When the window changes, old labels stop working and Keyway says so, instead of clicking where a control used to be.
 
@@ -52,11 +52,11 @@ When the window changes, old labels stop working and Keyway says so, instead of 
 - the app you were using
 - what you pressed, what you expected, and what happened
 
-If labels are missing in one app, the [troubleshooting guide](https://keyway.rajgupta.site/guides/troubleshooting) covers the usual causes. Please leave out window contents you wouldn't want public.
+If labels are missing in one app, the [troubleshooting guide](https://usekeyway.com/guides/troubleshooting) covers the usual causes. Please leave out window contents you wouldn't want public.
 
 ## Links
 
-- [Website](https://keyway.rajgupta.site/)
-- [Guides](https://keyway.rajgupta.site/guides)
-- [Pricing](https://keyway.rajgupta.site/pricing)
-- [Compared with Homerow, Shortcat, Vimac and Scoot](https://keyway.rajgupta.site/alternatives)
+- [Website](https://usekeyway.com/)
+- [Guides](https://usekeyway.com/guides)
+- [Pricing](https://usekeyway.com/pricing)
+- [Compared with Homerow, Shortcat, Vimac and Scoot](https://usekeyway.com/alternatives)
